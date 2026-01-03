@@ -1,0 +1,3 @@
+Installation via a link may not be supported by all launchers. For example, you can use Prism Launcher for this installation method.
+
+The link always uses the latest version available. If there is a more stable version of the modpack, it will be installed instead. Simply paste the new link from the readme file into the import field. The link in the readme file will be updated as new modpack updates are released.
